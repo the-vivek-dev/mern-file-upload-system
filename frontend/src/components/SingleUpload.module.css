@@ -1,0 +1,116 @@
+.main_container {
+  display: flex;
+  justify-content: center;
+}
+
+.main {
+  border: 0.2rem groove black;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  width: 35rem;
+  background-color: rgb(226, 226, 226);
+}
+
+.user_registration {
+  display: flex;
+  justify-content: center;
+}
+.userName_container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  align-items: center;
+}
+.profile_picture {
+  font-weight: bolder;
+}
+.image_icon {
+  border: 2px solid rgb(33, 33, 71);
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.image_icon_container {
+  border: 1px groove rgb(182, 176, 176);
+  padding: 0.5rem;
+  border-radius: 0.2rem;
+  box-shadow: 2px 2px 2px 1px gray;
+  display: flex;
+  align-items: center;
+  width: 26rem;
+  justify-content: space-between;
+}
+.browse {
+  border: 1px groove gray;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+.browse:hover {
+  border: 1px groove red;
+}
+
+.text_color {
+  font-size: 0.8rem;
+  font-weight: bolder;
+  color: rgb(71, 71, 71);
+}
+.name_container {
+  display: flex;
+  justify-content: center;
+}
+.name_lable {
+  font-weight: bolder;
+}
+.name_input {
+  width: 26rem;
+  height: 1.8rem;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+}
+.imageIcon_and_text {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+.submitBtn {
+  display: flex;
+  justify-content: center;
+}
+
+.submitBtn > button {
+  background-color: #182b53;
+  color: white;
+  padding: 0.6rem 3rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 0.2rem groove black;
+}
+
+.submitBtn > button:hover {
+  background-color: #506ec7;
+}
+.error_container {
+  height: 1rem;
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+  color: red;
+}
+.copyright_notice {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 10px;
+}
+.name_cross_icon {
+  display: flex;
+  gap: 2rem;
+}
